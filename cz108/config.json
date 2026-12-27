@@ -1,0 +1,41 @@
+{
+  "T_radial_uK": 10,
+  "T_axial_uK": 10,
+  "trap": {
+    "waist": 1.0,
+    "wavelength": 0.85,
+    "depth": 5.0
+  },
+  "drive_wavelength_nm": [
+    420,
+    1013
+  ],
+  "excitation_axis": "y",
+  "site_um": 2.5,
+  "axis": "x",
+  "axis_tweezer": "z",
+  "blockade_MHz": 117.9648,
+  "C_MHz_um6": 28800.0,
+  "B_G": 10.8,
+  "B_RMS_mG": 1.0,
+  "split_MHz": 30.28346758278119,
+  "slope_MHz_G": 1.4293190846119685,
+  "offset_from_8p5G_MHz": 3.2796648101876116,
+  "sigmaD_kHz": 43.20625898251224,
+  "rabi_MHz": 4.6032692307692304,
+  "delta_MHz": 7800.0,
+  "IR_power_rms": 0.005,
+  "IR_slope_MHz": 20.0,
+  "IR_dressing_MHz": -2.928199001912546,
+  "phase_image": 2,
+  "phase_min_Hz": 1.0,
+  "phase_max_Hz": 20000000.0,
+  "phase_rms_mrad": 11.66931377589632,
+  "room_K": 300,
+  "tau_room_us": 72.50999380968894,
+  "tau_rad_us": 155.048862422765,
+  "BBR_fraction": 0.5323410138155088,
+  "arc": "3.10.2",
+  "decay_to_other_ground": 0.3507442396383684,
+  "steps": 320
+}

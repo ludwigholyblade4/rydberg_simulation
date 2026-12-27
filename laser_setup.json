@@ -1,0 +1,9 @@
+{
+  "plan": "edge80",
+  "temperature_uK": 5.0,
+  "other_local_kHz": 10.0,
+  "ir_slope_MHz": 20.0,
+  "steps": 640,
+  "seed": 81287,
+  "pairs": 32
+}

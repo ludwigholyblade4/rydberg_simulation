@@ -1,0 +1,22 @@
+{
+  "best_edge": "edge80",
+  "verified": true,
+  "settings": {
+    "blue": 237.0,
+    "ir": 303.0,
+    "delta": 7800.0,
+    "split": 24.0,
+    "blockade": 450.0,
+    "hyperfine": 6800.0,
+    "edge": 0.02,
+    "tau_e": 0.11,
+    "tau_r": 88.0,
+    "t2": 3.0,
+    "distance": 2.0,
+    "rms": 0.1,
+    "neighbor": true,
+    "trim": 0.0
+  },
+  "steps": 640,
+  "order": 2
+}

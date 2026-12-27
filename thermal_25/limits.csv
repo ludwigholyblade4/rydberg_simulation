@@ -1,0 +1,15 @@
+﻿mode,metric,target,first_crossing_uK
+fixed,CZ_pct,99.75,not reached
+fixed,CZ_pct,99.7,2.0678848278311017
+fixed,CZ_pct,99.5,8.59388952932806
+fixed,CZ_pct,99.0,15.023876402141624
+fixed,T2_IRon_us,5.0,7.754578932766014
+fixed,T2_IRoff_us,5.0,10.010224934907894
+fixed,pair_loss_ppm,100.0,21.041599807320445
+calibrated,CZ_pct,99.75,4.1945860265975226
+calibrated,CZ_pct,99.7,6.535636085234009
+calibrated,CZ_pct,99.5,10.83732203538666
+calibrated,CZ_pct,99.0,16.881376103341466
+calibrated,T2_IRon_us,5.0,7.754578932766014
+calibrated,T2_IRoff_us,5.0,10.010224934907894
+calibrated,pair_loss_ppm,100.0,21.044569656245837

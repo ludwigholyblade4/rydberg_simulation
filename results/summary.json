@@ -1,0 +1,98 @@
+{
+  "settings": {
+    "n": 53,
+    "distance_um": 2.0,
+    "blockade_source": "paper",
+    "paper_blockade_MHz": 450.0,
+    "relative_distance_rms_um": 0.1,
+    "rabi_MHz": 4.6,
+    "blue_MHz": 237.0,
+    "ir_MHz": 303.0,
+    "intermediate_red_MHz": 7800.0,
+    "hyperfine_MHz": 6800.0,
+    "tau_e_us": 0.11,
+    "tau_r_us": 88.0,
+    "T2star_us": 3.0,
+    "edge_ns": 20.0,
+    "steps": 960,
+    "quadrature_order": 5
+  },
+  "blockade_MHz": 450.0,
+  "two_photon_approx_MHz": 4.6032692307692304,
+  "published": {
+    "amplitude": 0.7049733914655495,
+    "ratio": 1.0431,
+    "phi0": -0.7318,
+    "linear": 0.0,
+    "cycles": 1.215,
+    "sign": 1
+  },
+  "calibrated": {
+    "amplitude": 0.6970119883258032,
+    "ratio": 1.0496048874049073,
+    "phi0": -0.7042467617736197,
+    "linear": 0.0,
+    "cycles": 1.215534825270261,
+    "sign": 1
+  },
+  "published_ns": 264.13043478260875,
+  "shaped_ns": 287.4467011457089,
+  "published_square": {
+    "fidelity": 0.9999383815435465,
+    "z_rad": 2.0990874672794484,
+    "phase_error_rad": 0.020111054750780358,
+    "leakage": 9.523943492739662e-07
+  },
+  "calibrated_square": {
+    "fidelity": 0.9999999986232858,
+    "z_rad": 2.118139036358822,
+    "phase_error_rad": 9.855792909203008e-12,
+    "leakage": 1.3767142981180314e-09
+  },
+  "fixed_pulse_at_pairinteraction_V": {
+    "fidelity": 0.9999995924278462,
+    "z_rad": 2.118139385399306,
+    "phase_error_rad": -0.0016013931720491143,
+    "leakage": 2.2903239527138908e-08
+  },
+  "budget": {
+    "base": {
+      "fidelity": 0.9999999999574121,
+      "z_rad": 2.118139385399306,
+      "phase_error_rad": -2.6444144148526094e-06,
+      "leakage": 4.153921651095516e-11
+    },
+    "with_neighbor": {
+      "fidelity": 0.9986745005688811,
+      "z_rad": 2.1012719617458777,
+      "phase_error_rad": 0.0008135853115697736,
+      "leakage": 0.0013249595272203374
+    },
+    "detuning_rms_MHz": 0.07502635967975885,
+    "joint_coherent_noise": 0.002918934678732592,
+    "event_counts": {
+      "scattering_1": 0.00035242324108967414,
+      "scattering_0": 0.0001554852792884282,
+      "T1": 0.00115353688392189
+    },
+    "estimated_fidelity": 0.9954897794089366
+  },
+  "paper_simulation_pct": [
+    99.53,
+    99.62
+  ],
+  "convergence": {
+    "time": {
+      "steps": 1920,
+      "fidelity_pct": 99.54895797702409,
+      "difference_pp": -1.996386956193419e-05,
+      "max_component_change_pp": 1.934268349934598e-05
+    },
+    "quadrature": {
+      "quadrature_order": 7,
+      "fidelity_pct": 99.54897794355487,
+      "difference_pp": 2.6612241299517336e-09,
+      "max_component_change_pp": 2.38450871334266e-09
+    }
+  }
+}

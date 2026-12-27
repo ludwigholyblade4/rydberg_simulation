@@ -1,0 +1,27 @@
+{
+  "trap": {
+    "waist": 1.0,
+    "wavelength": 0.85,
+    "depth": 5.0
+  },
+  "trap_frequencies_kHz": [
+    48.22872353822896,
+    48.22872353822896,
+    9.226985175640786
+  ],
+  "U_uK": 239.96215366831106,
+  "zR_um": 3.6959913571644627,
+  "site_um": 2.5,
+  "beams_nm": [
+    420,
+    1013
+  ],
+  "k_cycles_um": 1.3937855497579088,
+  "k_direction": "y",
+  "separation_direction": "x",
+  "trap_axis": "z",
+  "other_local_kHz": 10.0,
+  "reps": 8,
+  "power": 17,
+  "trajectories_per_temperature": 1048576
+}

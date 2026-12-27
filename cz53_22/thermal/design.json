@@ -1,0 +1,36 @@
+{
+  "original_thermal": {
+    "edge_us": 0.0,
+    "pulse": {
+      "amplitude": 0.7049733914655495,
+      "ratio": 1.0431,
+      "phi0": -0.7318,
+      "linear": 0.0,
+      "cycles": 1.215,
+      "sign": 1.0
+    },
+    "z_rad": -1.1434054367453177,
+    "z_nominal_rad": -1.1551664859527229,
+    "phase_error_rad": 0.02243962900243658,
+    "duration_ns": 263.9428499812007,
+    "coherent_avg_ppm": 3566.259078705336,
+    "coherent_coarse_ppm": 3562.483802043603
+  },
+  "edge60_thermal": {
+    "edge_us": 0.06,
+    "pulse": {
+      "amplitude": 0.6839964608133311,
+      "ratio": 1.051111521771824,
+      "phi0": -0.6769196326054425,
+      "linear": 0.0,
+      "cycles": 1.2220680319672441,
+      "sign": 1
+    },
+    "z_rad": 0.5350381199170051,
+    "z_nominal_rad": 0.5232452271216693,
+    "phase_error_rad": -0.02388461111633815,
+    "duration_ns": 335.0782874307419,
+    "coherent_avg_ppm": 662.4277578934912,
+    "coherent_coarse_ppm": 659.9133113696088
+  }
+}

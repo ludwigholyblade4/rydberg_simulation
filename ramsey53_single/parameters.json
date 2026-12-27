@@ -1,0 +1,73 @@
+{
+  "state": "87Rb |F=2,mF=0> to 53S1/2 mJ=1/2",
+  "field_G": 10.8,
+  "laser_nm": [
+    420.3056,
+    1014.777
+  ],
+  "geometry": "counterpropagating radial",
+  "site": "one atom per run",
+  "tweezers": {
+    "SLM": {
+      "waist": 1.0,
+      "wavelength": 0.85,
+      "depth": 4.5840562071320665
+    },
+    "AOD": {
+      "waist": 1.0,
+      "wavelength": 0.852,
+      "depth": 4.5840562071320665
+    }
+  },
+  "temperatures_uK": [
+    20,
+    10,
+    5
+  ],
+  "depth_mK": 0.22,
+  "depth_MHz": 4.5840562071320665,
+  "recapture_depth_mK": 0.22,
+  "primary": "explicit_noise_only",
+  "extra_background_kHz": 0.0,
+  "fit_to_measured_T2": false,
+  "pulse_ns": 78.39999999999999,
+  "samples_per_pulse": 98,
+  "pulse_area_cycles": 0.25105270975746063,
+  "dark_trap_ns": "2*pulse_ns+1000*tau_us",
+  "peak_MHz": 4.194,
+  "detunings_MHz": [
+    -8745.5,
+    -8804.0,
+    -8890.2
+  ],
+  "intensity_model": "quasistatic, independent across colors, held throughout each sequence",
+  "blue_RIN": 0.0029,
+  "blue_RIN_range": [
+    0.0026,
+    0.0032
+  ],
+  "blue_source": "in-loop shot-to-shot proxy, pulse only",
+  "IR_RIN": 0.005,
+  "IR_MHz": [
+    59.18856138837819,
+    130.8765705233704,
+    95.4921044759704
+  ],
+  "IR_slope_MHz": -0.8427996099574876,
+  "IR_kHz": 4.213998049787438,
+  "IR_only_free_us": 53.412240912316015,
+  "nominal_t1_us": 73.0,
+  "B_rms_mG": 1.0,
+  "B_slope_MHz_per_G": 1.429028597956761,
+  "B_kHz": 1.4290285979567612,
+  "B_source": "quasistatic reference, no measured RMS",
+  "phase_source": "420 candidate 2 as one-sided reference for each beam, independent, finite-pulse filter",
+  "phase_band_Hz": [
+    1.0,
+    20000000.0
+  ],
+  "phase_mrad_per_beam": 11.66931377589632,
+  "scatter_per_s": 866.9979940336171,
+  "effective_T1_us": 68.65478035034647,
+  "thermal_phases": "effective Doppler k_eff v_x, joint sampling with recapture"
+}

@@ -1,0 +1,10 @@
+﻿parameter,value,metric,error_pct
+edge_ns,0,coherent_with_neighbor_pct,0.20096125778135132
+edge_ns,10,coherent_with_neighbor_pct,0.18171016357294567
+edge_ns,20,coherent_with_neighbor_pct,0.13275763586346745
+edge_ns,30,coherent_with_neighbor_pct,0.07603097877199039
+relative_distance_rms_um,0,position_only_pct,0.0
+relative_distance_rms_um,0.05,position_only_pct,0.00012737012816956252
+relative_distance_rms_um,0.1,position_only_pct,0.0005476522462259367
+relative_distance_rms_um,0.15,position_only_pct,0.0013831431738729864
+relative_distance_rms_um,0.2,position_only_pct,0.0028650984528699203

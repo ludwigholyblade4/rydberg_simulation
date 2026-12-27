@@ -1,0 +1,7 @@
+﻿axis,observable,target,interpolated_temp_uK
+radial,CZ_pct,99.75,6.943266912590162
+radial,CZ_pct,99.7,15.814548294099135
+radial,CZ_pct,99.5,33.10257784745949
+radial,T2_IRon_us,5,7.760279434387785
+radial,T2_IRoff_us,5,10.0098676727947
+radial,pair_loss_ppm,100,23.434754895987677

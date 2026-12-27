@@ -1,0 +1,84 @@
+{
+  "settings": {
+    "n": 53,
+    "distance_um": 2.0,
+    "blockade_source": "pairinteraction",
+    "paper_blockade_MHz": 450.0,
+    "relative_distance_rms_um": 0.1,
+    "rabi_MHz": 4.6,
+    "blue_MHz": 237.0,
+    "ir_MHz": 303.0,
+    "intermediate_red_MHz": 7800.0,
+    "hyperfine_MHz": 6800.0,
+    "tau_e_us": 0.11,
+    "tau_r_us": 88.0,
+    "T2star_us": 3.0,
+    "edge_ns": 20.0,
+    "steps": 960,
+    "quadrature_order": 5
+  },
+  "blockade_MHz": 488.50283576482684,
+  "two_photon_approx_MHz": 4.6032692307692304,
+  "published": {
+    "amplitude": 0.7049733914655495,
+    "ratio": 1.0431,
+    "phi0": -0.7318,
+    "linear": 0.0,
+    "cycles": 1.215,
+    "sign": 1
+  },
+  "calibrated": {
+    "amplitude": 0.6976372134462601,
+    "ratio": 1.0490626955228581,
+    "phi0": -0.7060925713412471,
+    "linear": 0.0,
+    "cycles": 1.2156029943906828,
+    "sign": 1
+  },
+  "published_ns": 264.13043478260875,
+  "shaped_ns": 287.4615205197137,
+  "published_square": {
+    "fidelity": 0.9999474764518161,
+    "z_rad": 2.0990874672794484,
+    "phase_error_rad": 0.018510123078422987,
+    "leakage": 1.1313960871506268e-06
+  },
+  "calibrated_square": {
+    "fidelity": 0.9999999999142857,
+    "z_rad": 2.1165935367076676,
+    "phase_error_rad": 5.6420252711183294e-12,
+    "leakage": 8.571432452697536e-11
+  },
+  "fixed_pulse_at_pairinteraction_V": {
+    "fidelity": 0.9999999999653246,
+    "z_rad": 2.1165938862420197,
+    "phase_error_rad": -2.4910795208566967e-06,
+    "leakage": 3.374422963275947e-11
+  },
+  "budget": {
+    "base": {
+      "fidelity": 0.9999999999653246,
+      "z_rad": 2.1165938862420197,
+      "phase_error_rad": -2.4910795208566967e-06,
+      "leakage": 3.374422963275947e-11
+    },
+    "with_neighbor": {
+      "fidelity": 0.9986724236413653,
+      "z_rad": 2.099727847297101,
+      "phase_error_rad": 0.0007087640414340662,
+      "leakage": 0.0013270599971380026
+    },
+    "detuning_rms_MHz": 0.07502635967975885,
+    "joint_coherent_noise": 0.002920487642398014,
+    "event_counts": {
+      "scattering_1": 0.00035234351082999866,
+      "scattering_0": 0.00015549415418863292,
+      "T1": 0.001153774584823195
+    },
+    "estimated_fidelity": 0.9954880592865265
+  },
+  "paper_simulation_pct": [
+    99.53,
+    99.62
+  ]
+}

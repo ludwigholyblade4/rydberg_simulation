@@ -1,0 +1,26 @@
+{
+  "input_file": "611154680.jpg",
+  "archive": "phase_inputs\\image-2.jpg",
+  "sha256": "eb14fa7bedd49850aa3743b81c521fab57d877d91b9c818f3563e1cd1d78ddb9",
+  "n_pixels": 795,
+  "band_edges_Hz": [
+    1.0,
+    100.0,
+    1000.0,
+    10000.0,
+    100000.0,
+    1000000.0,
+    20000000.0
+  ],
+  "low_cutoff_Hz": 100000.0,
+  "interpretation": "Sphi = 10^(dB/10) rad^2/Hz one-sided, Snu = f^2 Sphi",
+  "sources": "420 nm trace, independent identical 1014 nm proxy",
+  "alternatives": "only_420 excludes 1014 phase noise; ssb_both doubles both PSDs",
+  "no_extra_frequency_background": true,
+  "measured_T2_used": false,
+  "static_frequency_variance_added_Hz2": 0.0,
+  "pulse_ns": 78.39999999999999,
+  "source_config": "../parameters.json",
+  "fine_filter_max_abs_diff": 1.6472267994060985e-11,
+  "old_normalized_filter_max_abs_diff": 4.036522893713368e-09
+}

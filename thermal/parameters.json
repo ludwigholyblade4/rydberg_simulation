@@ -1,0 +1,30 @@
+{
+  "excitation": "radial",
+  "motion": "xyz",
+  "trap": {
+    "waist": 1.0,
+    "wavelength": 0.85,
+    "depth": 5.0
+  },
+  "U_uK": 239.96215366831106,
+  "zR_um": 3.6959913571644627,
+  "frequency_kHz": [
+    48.22872353822896,
+    48.22872353822896,
+    9.226985175640786
+  ],
+  "time_us": 0.3582837448509912,
+  "lambda_nm": [
+    420,
+    1013
+  ],
+  "other_kHz": 10.0,
+  "site_um": 2.0,
+  "nominal_MHz": 450.0,
+  "B_G": 8.5,
+  "additional_magnetic_noise_mG": 0,
+  "rabi_MHz": 4.6032692307692304,
+  "laser_cost": 0.0003865074884114028,
+  "samples_per_T": 1048576,
+  "replicates": 8
+}

@@ -1,0 +1,15 @@
+{
+  "plan": "edge80",
+  "temperature_uK": 5.0,
+  "other_local_kHz": 10.0,
+  "ir_slope_MHz": 20.0,
+  "steps": 640,
+  "seed": 81287,
+  "pairs": 32,
+  "local_T2_us": 7.01577494196819,
+  "native_slope_MHz": -2.9396878971965634,
+  "extra_MHz": 22.939687897196563,
+  "min_Hz": 10000.0,
+  "max_Hz": 30000000.0,
+  "psd": "example_psd.csv"
+}
