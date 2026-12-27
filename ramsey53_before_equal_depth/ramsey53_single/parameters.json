@@ -1,0 +1,87 @@
+{
+  "state": "87Rb |F=2,mF=0> to 53S1/2 mJ=1/2",
+  "field_G": 10.8,
+  "laser_nm": [
+    420.3056,
+    1014.777
+  ],
+  "geometry": "counterpropagating radial",
+  "site": "one atom per run",
+  "tweezers": {
+    "SLM": {
+      "waist": 1.0,
+      "wavelength": 0.85,
+      "depth": 4.66
+    },
+    "AOD": {
+      "waist": 1.0,
+      "wavelength": 0.852,
+      "depth": 2.3
+    }
+  },
+  "temperatures_uK": [
+    20,
+    10,
+    5
+  ],
+  "reference_us": [
+    1.03,
+    1.39
+  ],
+  "reference_temperatures_uK": [
+    11.2,
+    14.3
+  ],
+  "initial_RIN": 0.00175,
+  "new_RIN": 0.005,
+  "pulse_ns": 78.39999999999999,
+  "samples_per_pulse": 98,
+  "pulse_area_cycles": 0.25105270975746063,
+  "dark_trap_ns": "2*pulse_ns+1000*tau_us",
+  "peak_MHz": 4.194,
+  "detunings_MHz": [
+    -8745.5,
+    -8804.0,
+    -8890.2
+  ],
+  "IR_MHz": [
+    59.18856138837819,
+    130.8765705233704,
+    95.4921044759704
+  ],
+  "IR_slope_MHz": -0.8427996099574876,
+  "IR_kHz": 4.213998049787438,
+  "IR_only_free_us": 53.412240912316015,
+  "nominal_t1_us": 73.0,
+  "scatter_per_s": 866.9979940336171,
+  "effective_T1_us": 68.65478035034647,
+  "pulse_sensitivity_ns": 96.2464555726791,
+  "thermal_phases": "effective Doppler k_eff v_x",
+  "calibration": [
+    {
+      "measured_us": 1.03,
+      "original_total_kHz": 193.7885611585758,
+      "background_without_ir_kHz": 193.78294844468263,
+      "with_new_ir_kHz": 193.82876176532253,
+      "common_free_us": 1.161226419594994,
+      "common_pulses_us": 1.0689577384033333
+    },
+    {
+      "measured_us": 1.39,
+      "original_total_kHz": 142.93200865769157,
+      "background_without_ir_kHz": 142.92439879504784,
+      "with_new_ir_kHz": 142.9865082813392,
+      "common_free_us": 1.57412808903909,
+      "common_pulses_us": 1.480815086757386
+    }
+  ],
+  "primary": "fixed_previous_width",
+  "previous_common_kHz": [
+    212.2291949000621,
+    153.61151097120666
+  ],
+  "updated_common_kHz": [
+    212.26590310150056,
+    153.66222292555906
+  ]
+}
